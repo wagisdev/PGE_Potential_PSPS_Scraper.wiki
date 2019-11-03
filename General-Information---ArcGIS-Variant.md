@@ -1,4 +1,8 @@
 # PGE Potential PSPS Scraper
+
+## UPDATE (03 Nov 2019)
+Updated CCC_PGE_Scraper.py to align with the Agnostic script.  Need to complete the last script to have them all operate the same way.
+
 Made at the request of a professional colleague in the affected area, this script is designed to scrape the PG&amp;E data feed for outage information and store it within a database.  This script is intended to be used within the Esri ArcGIS environment as all the SQL calls are pulling from their library.
 
 What is required for this data set to work out of the box, is source data formatted similiarily to https://gis.cccounty.us/Downloads/General%20County%20Data/CCC_Adddress_Points.zip
