@@ -5,6 +5,8 @@ Adjustments to the rebuild process have been made.  It is advisable that you run
 
 350K seed addresses with 1 set equates out to about 12 hours.  This is due to the fact that it will take the seed and use it to capture any and all similar addresses that are in the same city and their account status.
 
+pyODBC requires http://download.microsoft.com/download/5/F/7/5F7ACAEB-8363-451F-9425-68A90F98B238/visualcppbuildtools_full.exe to be installed before you can use it.
+
 
 ## General Info
 
